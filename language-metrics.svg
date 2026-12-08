@@ -18,7 +18,7 @@
   <circle cx="28" cy="149" r="6" fill="#e34c26" />
   <text x="44" y="154" class="label">HTML</text>
   <rect x="210" y="138" width="500" height="12" rx="6" fill="#21262d" />
-  <rect x="210" y="138" width="118.9" height="12" rx="6" fill="#e34c26" />
+  <rect x="210" y="138" width="118.8" height="12" rx="6" fill="#e34c26" />
   <text x="770" y="154" class="value" text-anchor="end">23.8%</text>
   <circle cx="28" cy="185" r="6" fill="#f1e05a" />
   <text x="44" y="190" class="label">JavaScript</text>
@@ -38,8 +38,8 @@
   <circle cx="28" cy="293" r="6" fill="#3572A5" />
   <text x="44" y="298" class="label">Python</text>
   <rect x="210" y="282" width="500" height="12" rx="6" fill="#21262d" />
-  <rect x="210" y="282" width="11.5" height="12" rx="6" fill="#3572A5" />
-  <text x="770" y="298" class="value" text-anchor="end">2.3%</text>
+  <rect x="210" y="282" width="11.8" height="12" rx="6" fill="#3572A5" />
+  <text x="770" y="298" class="value" text-anchor="end">2.4%</text>
   <circle cx="28" cy="329" r="6" fill="#4F5D95" />
   <text x="44" y="334" class="label">PHP</text>
   <rect x="210" y="318" width="500" height="12" rx="6" fill="#21262d" />
