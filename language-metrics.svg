@@ -13,17 +13,17 @@
   <circle cx="28" cy="113" r="6" fill="#3178c6" />
   <text x="44" y="118" class="label">TypeScript</text>
   <rect x="210" y="102" width="500" height="12" rx="6" fill="#21262d" />
-  <rect x="210" y="102" width="268.5" height="12" rx="6" fill="#3178c6" />
-  <text x="770" y="118" class="value" text-anchor="end">53.7%</text>
+  <rect x="210" y="102" width="269.1" height="12" rx="6" fill="#3178c6" />
+  <text x="770" y="118" class="value" text-anchor="end">53.8%</text>
   <circle cx="28" cy="149" r="6" fill="#e34c26" />
   <text x="44" y="154" class="label">HTML</text>
   <rect x="210" y="138" width="500" height="12" rx="6" fill="#21262d" />
-  <rect x="210" y="138" width="106.6" height="12" rx="6" fill="#e34c26" />
+  <rect x="210" y="138" width="106.4" height="12" rx="6" fill="#e34c26" />
   <text x="770" y="154" class="value" text-anchor="end">21.3%</text>
   <circle cx="28" cy="185" r="6" fill="#f1e05a" />
   <text x="44" y="190" class="label">JavaScript</text>
   <rect x="210" y="174" width="500" height="12" rx="6" fill="#21262d" />
-  <rect x="210" y="174" width="57.7" height="12" rx="6" fill="#f1e05a" />
+  <rect x="210" y="174" width="57.6" height="12" rx="6" fill="#f1e05a" />
   <text x="770" y="190" class="value" text-anchor="end">11.5%</text>
   <circle cx="28" cy="221" r="6" fill="#663399" />
   <text x="44" y="226" class="label">CSS</text>
@@ -48,6 +48,6 @@
   <circle cx="28" cy="365" r="6" fill="#8b949e" />
   <text x="44" y="370" class="label">SCSS</text>
   <rect x="210" y="354" width="500" height="12" rx="6" fill="#21262d" />
-  <rect x="210" y="354" width="3.2" height="12" rx="6" fill="#8b949e" />
+  <rect x="210" y="354" width="3.1" height="12" rx="6" fill="#8b949e" />
   <text x="770" y="370" class="value" text-anchor="end">0.6%</text>
 </svg>
