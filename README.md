@@ -60,11 +60,11 @@ The labels below explain how I classify them.
 ## GitHub activity
 
 <p align="center">
-  <img src="./github-metrics.svg?v=52505796377" alt="Dylan's GitHub activity metrics" width="100%" />
+  <img src="./github-metrics.svg?v=52733482056" alt="Dylan's GitHub activity metrics" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./language-metrics.svg?v=52505796377" alt="Languages used across Dylan's public repositories" width="100%" />
+  <img src="./language-metrics.svg?v=52733482056" alt="Languages used across Dylan's public repositories" width="100%" />
 </p>
 
 ## Explore my work
